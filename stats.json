@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "oisix": {
     "rank": 5,
     "wins": 46,
@@ -22,14 +22,7 @@
       "ab": 411,
       "hr": 11,
       "rbi": 54,
-      "sb": 10,
-      "recent": {
-        "games": 5,
-        "ab": 20,
-        "h": 4,
-        "rbi": 1,
-        "avg": ".200"
-      }
+      "sb": 10
     },
     {
       "name": "大川陽大",
@@ -37,14 +30,7 @@
       "ab": 351,
       "hr": 5,
       "rbi": 40,
-      "sb": 6,
-      "recent": {
-        "games": 5,
-        "ab": 15,
-        "h": 4,
-        "rbi": 1,
-        "avg": ".267"
-      }
+      "sb": 6
     },
     {
       "name": "高義博",
@@ -52,14 +38,7 @@
       "ab": 390,
       "hr": 5,
       "rbi": 30,
-      "sb": 48,
-      "recent": {
-        "games": 5,
-        "ab": 24,
-        "h": 11,
-        "rbi": 4,
-        "avg": ".458"
-      }
+      "sb": 48
     },
     {
       "name": "園部佳太",
@@ -67,14 +46,7 @@
       "ab": 283,
       "hr": 3,
       "rbi": 39,
-      "sb": 6,
-      "recent": {
-        "games": 3,
-        "ab": 6,
-        "h": 4,
-        "rbi": 2,
-        "avg": ".667"
-      }
+      "sb": 6
     }
   ],
   "pitching": [
@@ -86,14 +58,7 @@
       "losses": 8,
       "saves": 0,
       "ip": "106.2",
-      "so": 61,
-      "recent": {
-        "apps": 2,
-        "ip": "11.1",
-        "er": 4,
-        "so": 4,
-        "era": "3.18"
-      }
+      "so": 61
     },
     {
       "name": "南波秀",
@@ -103,14 +68,7 @@
       "losses": 6,
       "saves": 0,
       "ip": "99",
-      "so": 50,
-      "recent": {
-        "apps": 1,
-        "ip": "5.2",
-        "er": 3,
-        "so": 6,
-        "era": "4.76"
-      }
+      "so": 50
     }
   ],
   "leagueRanks": {
@@ -149,61 +107,8 @@
   },
   "recent": {
     "streak": null,
-    "monthRecord": {
-      "wins": 0,
-      "losses": 0,
-      "ties": 0
-    },
-    "recent5": "WTWLW",
-    "lastGames": [
-      {
-        "opponent": "ロッテ",
-        "oisixScore": 5,
-        "oppScore": 3,
-        "result": "W"
-      },
-      {
-        "opponent": "ロッテ",
-        "oisixScore": 3,
-        "oppScore": 3,
-        "result": "T"
-      },
-      {
-        "opponent": "ロッテ",
-        "oisixScore": 7,
-        "oppScore": 6,
-        "result": "W"
-      },
-      {
-        "opponent": "楽天",
-        "oisixScore": 3,
-        "oppScore": 8,
-        "result": "L"
-      },
-      {
-        "opponent": "楽天",
-        "oisixScore": 8,
-        "oppScore": 6,
-        "result": "W"
-      },
-      {
-        "opponent": "ヤクルト",
-        "oisixScore": 3,
-        "oppScore": 2,
-        "result": "W"
-      },
-      {
-        "opponent": "巨人",
-        "oisixScore": 0,
-        "oppScore": 2,
-        "result": "L"
-      },
-      {
-        "opponent": "楽天",
-        "oisixScore": 1,
-        "oppScore": 2,
-        "result": "L"
-      }
-    ]
+    "monthRecord": null,
+    "recent5": "",
+    "lastGames": []
   }
 }
